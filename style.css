@@ -911,8 +911,8 @@ html:not(.shell) .tab-panel + .tab-panel {
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 0.5rem;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.4rem;
   margin: -0.4rem 0 1.2rem;
 }
 
