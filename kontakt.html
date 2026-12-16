@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt – MG Digital Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="index.html" class="brand">
+        <span class="brand-name">MG Digital Solutions</span>
+        <span class="brand-owner">Inhaber Matthias Greisinger</span>
+      </a>
+    </header>
+
+    <section class="hero" style="margin-bottom: 1.75rem;">
+      <h1>Kontakt &amp; App-Support</h1>
+      <p>
+        Fragen zu meinen Apps (z. B. KUGELBLITZ), Projekten oder Kooperationsanfragen? Schreib mir direkt über das Formular oder per E-Mail an <a href="mailto:greisinger.digital@gmail.com" style="color: var(--accent); text-decoration: none;">greisinger.digital@gmail.com</a>.
+      </p>
+    </section>
+
+    <form action="https://api.web3forms.com/submit" method="POST" class="card">
+      <input type="hidden" name="access_key" value="a77b3ca4-da53-4bfa-afa6-8a0711d4d3d0" />
+      <input type="hidden" name="subject" value="Neue Kontaktanfrage über greisinger-digitalsolutions.de" />
+      <input type="checkbox" name="botcheck" style="display: none;" />
+
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required placeholder="Dein Name" />
+      </div>
+
+      <div class="form-group">
+        <label for="email">E-Mail-Adresse</label>
+        <input type="email" id="email" name="email" required placeholder="deine@email.de" />
+      </div>
+
+      <div class="form-group">
+        <label for="message">Nachricht</label>
+        <textarea id="message" name="message" rows="5" required placeholder="Wie kann ich dir helfen?"></textarea>
+      </div>
+
+      <p class="form-note">
+        Mit dem Absenden erklärst du dich mit der Verarbeitung deiner Angaben gemäß der <a href="datenschutz.html#kontaktformular">Datenschutzerklärung</a> einverstanden.
+      </p>
+
+      <button type="submit" class="btn btn-primary">Nachricht senden</button>
+    </form>
+  </div>
+
+  <footer class="legal-bar">
+    <span class="legal-copy">&copy; 2026 MG Digital Solutions</span>
+    <nav class="legal-links" aria-label="Rechtliches">
+      <a href="index.html">Startseite</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </nav>
+  </footer>
+</body>
+</html>
