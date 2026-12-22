@@ -1064,3 +1064,23 @@ html:not(.shell) .tab-panel + .tab-panel {
 html.shell .project-img {
   aspect-ratio: 21 / 9;
 }
+
+/* „Direkter Draht“-Kasten */
+.about .about-cta p {
+  color: var(--text);
+  margin-bottom: 0;
+}
+
+.about-cta-title {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+.about .about-role + .about-sub {
+  margin-top: 1.25rem;
+}
