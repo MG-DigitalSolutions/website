@@ -1084,3 +1084,17 @@ html.shell .project-img {
 .about .about-role + .about-sub {
   margin-top: 1.25rem;
 }
+
+/* Kontaktseite (keine Inline-Styles, wegen der Schutzregeln im <head>) */
+.hero.hero-compact {
+  margin-bottom: 1.75rem;
+}
+
+.hero .mail-link {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.botcheck {
+  display: none;
+}
